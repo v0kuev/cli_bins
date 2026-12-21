@@ -11,9 +11,9 @@ type BinList struct {
 }
 
 func createBin(){
-	
+
 }
 
 func main() {
-
+	createBin()
 }
