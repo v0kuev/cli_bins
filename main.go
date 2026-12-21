@@ -1,19 +1,29 @@
 package main
 
+import (
+	"fmt"
+	"time"
+)
+
 type Bin struct {
 	id       string
 	private  bool
-	createAr string
+	createAr time.Time
 	name     string
 }
 type BinList struct {
 	Bins []Bin
 }
 
-func createBin(){
-
+func newBin(id string, private bool, name string) *Bin {
+	return &Bin{
+		id:       id,
+		private:  private,
+		createAr: time.Now(),
+		name:     name,
+	}
 }
 
 func main() {
-	createBin()
+	fmt.Println(newBin("1", false, "Alex"))
 }
