@@ -1,19 +1,13 @@
 package main
 
-type Bin struct {
-	id       string
-	private  bool
-	createAr string
-	name     string
-}
-type BinList struct {
-	Bins []Bin
-}
+import (
+	"fmt"
 
-func createBin(){
-	
-}
+	"demo/bin/bins"
+	"demo/bin/storage"
+)
 
 func main() {
-
+	fmt.Println(bins.NewBin("1", false, "Alex"))
+	fmt.Println(storage.NewBinList())
 }
