@@ -9,9 +9,7 @@ type Bin struct {
 	createdAt time.Time
 	name      string
 }
-type BinList struct {
-	Bins []Bin
-}
+
 
 func NewBin(id string, private bool, name string) *Bin {
 	return &Bin{
@@ -22,8 +20,4 @@ func NewBin(id string, private bool, name string) *Bin {
 	}
 }
 
-func NewBinList() *BinList {
-	return &BinList{
-		Bins: []Bin{},
-	}
-}
+
